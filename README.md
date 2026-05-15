@@ -2,7 +2,7 @@
 A MATLAB GUI for analyzing double-squirrel-cage induction motors. Calculates equivalent circuit parameters, validates skin effect, and plots dynamic torque-speed characteristics using No-Load and Blocked-Rotor test data.
 
 ## Project Owners
-220702022 Burak ŞEN
+220702022 Burak ŞEN\
 220702068 Ali Çağan KEŞ
 
 # Induction Motor Analyzer: Double-Squirrel-Cage Rotor
